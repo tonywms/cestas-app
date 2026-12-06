@@ -219,6 +219,7 @@ return (
             <p className="mt-2 text-sm font-medium text-white/65">
               Sua operação está pronta para começar.
             </p>
+            <p className="mt-3 text-[11px] leading-5 text-[#d4e8da]">Desenvolvido por <strong className="font-extrabold tracking-[.08em] text-white">TAL SOFTHOUSE</strong></p>
 
           </div>
 
