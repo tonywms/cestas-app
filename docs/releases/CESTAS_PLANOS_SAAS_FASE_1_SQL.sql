@@ -11,7 +11,7 @@ create table if not exists public.empresa_planos (
 alter table public.empresa_planos enable row level security;
 
 -- A leitura direta é restrita à própria empresa; escrita comercial é apenas server-side.
-revoke all on table public.empresa_planos from anon;
+revoke all on table public.empresa_planos from anon, authenticated;
 grant select on table public.empresa_planos to authenticated;
 
 drop policy if exists empresa_planos_select_propria_empresa on public.empresa_planos;
