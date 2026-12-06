@@ -10,6 +10,8 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: "Cestas APP",
+  creator: "TAL SOFTHOUSE",
+  authors: [{ name: "TAL SOFTHOUSE" }],
   description: "Gestão inteligente de cestas, entregas, clientes e recebimentos.",
 };
 
