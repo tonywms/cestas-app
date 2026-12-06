@@ -578,6 +578,7 @@ export default async function AdminPage() {
             </div>
           </section>
         )}
+        <footer className="mt-8 border-t border-[#dce7df] px-3 py-5 text-center text-[11px] leading-5 text-[#526858]">Desenvolvido por <strong className="font-extrabold tracking-[.08em] text-[#174b31]">TAL SOFTHOUSE</strong></footer>
       </div>
     </main>
   );
