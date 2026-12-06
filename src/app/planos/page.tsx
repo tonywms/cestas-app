@@ -39,7 +39,7 @@ export default function PlanosPage() {
             <p className="mt-1 text-xs leading-relaxed text-[#506357] sm:text-[13px]">Segurança e isolamento de dados em todos os planos. Preços, usuários e condições comerciais são definidos em proposta.</p>
           </div>
         </aside>
-        <footer className="mt-7 text-center text-[11px] font-medium text-[#607267]">CESTAS APP · TAL SOFTHOUSE</footer>
+        <footer className="mt-7 text-center text-[11px] font-medium text-[#607267]">Desenvolvido por <strong className="font-extrabold tracking-[.08em] text-[#174b31]">TAL SOFTHOUSE</strong></footer>
       </div>
     </main>
   );
