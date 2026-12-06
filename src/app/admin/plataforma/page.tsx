@@ -263,6 +263,12 @@ export default async function PlataformaPage() {
           </KpiGrid>
         </Hero>
 
+        <div className="mt-4">
+          <Link href="/admin/plataforma/planos" className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-[16px] border border-emerald-200 bg-white px-5 text-[12px] font-black text-emerald-800 shadow-sm">
+            <ShieldCheck size={17}/> Gerenciar planos Básico, Pro e Premium
+          </Link>
+        </div>
+
         <section className="mt-7">
           <div className="mb-4 flex items-end justify-between gap-4">
             <div>
