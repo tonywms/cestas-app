@@ -173,6 +173,7 @@ export default function OnboardingScreen() {
             </button>
           </div>
         </section>
+        <footer className="shrink-0 px-6 pb-[max(20px,env(safe-area-inset-bottom))] pt-1 text-center text-[11px] leading-5 text-[#526858]">Desenvolvido por <strong className="font-extrabold tracking-[.08em] text-[#174b31]">TAL SOFTHOUSE</strong></footer>
       </div>
     </main>
   );
