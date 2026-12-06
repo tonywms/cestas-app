@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function PlanosPage() {
   return (
-    <main className="min-h-screen bg-[#f1f7f2] text-[#102619]">
+    <main className="min-h-screen bg-[#f7faf8] text-[#102619]">
       <div className="mx-auto max-w-[1240px] px-4 pb-24 pt-7 sm:px-6 lg:px-9">
         <header className="flex flex-wrap items-center justify-between gap-4">
           <Link href="/" className="inline-flex items-center gap-2 rounded-full border border-emerald-100 bg-white px-4 py-3 text-sm font-bold text-emerald-950 shadow-sm">
@@ -19,22 +19,24 @@ export default function PlanosPage() {
             <ShieldCheck size={15}/> TAL SOFTHOUSE
           </span>
         </header>
-        <section className="mx-auto max-w-[900px] py-14 text-center sm:py-20">
+        <section className="mx-auto max-w-[900px] py-9 text-center sm:py-12">
           <span className="inline-flex items-center gap-2 rounded-full bg-emerald-100 px-4 py-2 text-xs font-black uppercase tracking-[.18em] text-emerald-800">
             <Sparkles size={15}/> Uma plataforma. Três formas de crescer.
           </span>
-          <h1 className="mt-7 text-[40px] font-black leading-[1.08] tracking-[-.055em] text-emerald-950 sm:text-[62px]">
+          <h1 className="mt-7 text-[34px] font-black leading-[1.08] tracking-[-.055em] text-emerald-950 sm:text-[48px]">
             A gestão certa para cada fase do seu negócio.
           </h1>
           <p className="mx-auto mt-6 max-w-[690px] text-[15px] leading-7 text-slate-600 sm:text-[17px]">
             Do controle diário de cestas à operação com QR Code, conciliação financeira e inteligência de gestão. Escolha o nível de recursos adequado à sua empresa.
           </p>
         </section>
-        <section className="grid gap-5 lg:grid-cols-3" aria-label="Comparação de planos">
+        <nav aria-label="Selecionar plano" className="mb-2 flex flex-wrap justify-center gap-2">{ORDEM_PLANOS.map(codigo => <a key={codigo} href={`#plano-${codigo}`} className="rounded-full border border-emerald-200 bg-white px-5 py-2.5 text-sm font-bold text-emerald-900 hover:bg-emerald-100 focus-visible:outline focus-visible:outline-emerald-600">{PLANOS[codigo].nome}</a>)}</nav>
+        <p className="text-center text-xs text-slate-500">Deslize para comparar os planos</p>
+        <section tabIndex={0} className="flex snap-x snap-mandatory gap-5 overflow-x-auto px-2 pb-8 pt-6 [scrollbar-width:thin] scroll-smooth" aria-label="Comparação de planos">
           {ORDEM_PLANOS.map((codigo) => {
             const plano = PLANOS[codigo];
             const pro = codigo === "PRO";
-            return <article key={codigo} className={`relative flex flex-col rounded-[30px] border p-6 shadow-[0_20px_55px_rgba(12,65,30,.07)] sm:p-8 ${pro ? "border-emerald-500 bg-[linear-gradient(160deg,#e6f7ec,#fff)] ring-2 ring-emerald-300" : "border-emerald-100 bg-white"}`}>
+            return <article id={`plano-${codigo}`} key={codigo} className={`relative flex w-[88%] shrink-0 snap-center flex-col rounded-[30px] border p-6 sm:w-[420px] lg:w-[480px] shadow-[0_20px_55px_rgba(12,65,30,.07)] sm:p-8 ${pro ? "border-emerald-500 bg-[linear-gradient(160deg,#e6f7ec,#fff)] ring-2 ring-emerald-300" : "border-emerald-100 bg-white"}`}>
               {pro && <span className="absolute -top-4 left-6 rounded-full bg-emerald-700 px-4 py-2 text-[11px] font-extrabold uppercase tracking-[.12em] text-white shadow-lg">Escolha em destaque</span>}
               <span className="flex h-12 w-12 items-center justify-center rounded-[17px] bg-emerald-100 text-emerald-800">
                 {codigo === "PREMIUM" ? <Crown size={23}/> : codigo === "PRO" ? <Sparkles size={23}/> : <Layers3 size={23}/>}
